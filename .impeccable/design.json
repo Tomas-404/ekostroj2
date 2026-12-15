@@ -1,0 +1,434 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T12:00:00Z",
+  "title": "Design System: EKOSTROJ s.r.o.",
+  "extensions": {
+    "colorMeta": {
+      "red": {
+        "role": "primary",
+        "displayName": "EKOSTROJ Red",
+        "canonical": "#c8261a",
+        "tonalRamp": [
+          "#320a06",
+          "#5a110c",
+          "#821911",
+          "#aa2016",
+          "#d35148",
+          "#e18881",
+          "#eebeba",
+          "#fae9e8"
+        ]
+      },
+      "red-dark": {
+        "role": "primary",
+        "displayName": "Deep Brick Red",
+        "canonical": "#a51d13",
+        "tonalRamp": [
+          "#290705",
+          "#4a0d09",
+          "#6b130c",
+          "#8c1910",
+          "#b74a42",
+          "#ce837d",
+          "#e4bbb8",
+          "#f6e8e7"
+        ]
+      },
+      "red-tint": {
+        "role": "primary",
+        "displayName": "Blush Tint",
+        "canonical": "#fbeceb",
+        "tonalRamp": [
+          "#3f3b3b",
+          "#716a6a",
+          "#a39999",
+          "#d5c9c8",
+          "#fcf0ef",
+          "#fdf5f4",
+          "#fef9f9",
+          "#fffdfd"
+        ]
+      },
+      "yellow": {
+        "role": "secondary",
+        "displayName": "Logo Yellow",
+        "canonical": "#ffb400",
+        "tonalRamp": [
+          "#402d00",
+          "#735100",
+          "#a67500",
+          "#d99900",
+          "#ffc333",
+          "#ffd673",
+          "#ffe8b2",
+          "#fff8e6"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Warm Ink",
+        "canonical": "#2a2624",
+        "tonalRamp": [
+          "#0a0a09",
+          "#131110",
+          "#1b1917",
+          "#24201f",
+          "#555150",
+          "#8a8887",
+          "#bfbebd",
+          "#eae9e9"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Warm Body Grey",
+        "canonical": "#4a4542",
+        "tonalRamp": [
+          "#121110",
+          "#211f1e",
+          "#302d2b",
+          "#3f3b38",
+          "#6e6a68",
+          "#9b9997",
+          "#c9c7c6",
+          "#edecec"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Grey",
+        "canonical": "#6b6562",
+        "tonalRamp": [
+          "#1b1918",
+          "#302d2c",
+          "#464240",
+          "#5b5653",
+          "#898481",
+          "#aeaaa9",
+          "#d3d1d0",
+          "#f0f0ef"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#e7e2de",
+        "tonalRamp": [
+          "#3a3838",
+          "#686664",
+          "#969390",
+          "#c4c0bd",
+          "#ece8e5",
+          "#f2efed",
+          "#f8f6f5",
+          "#fdfcfc"
+        ]
+      },
+      "bg": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#404040",
+          "#737373",
+          "#a6a6a6",
+          "#d9d9d9",
+          "#ffffff",
+          "#ffffff",
+          "#ffffff",
+          "#ffffff"
+        ]
+      },
+      "tint": {
+        "role": "neutral",
+        "displayName": "Warm Mist",
+        "canonical": "#f6f4f2",
+        "tonalRamp": [
+          "#3e3d3c",
+          "#6f6e6d",
+          "#a09f9d",
+          "#d1cfce",
+          "#f8f6f5",
+          "#faf9f8",
+          "#fcfcfb",
+          "#fefefe"
+        ]
+      },
+      "dark": {
+        "role": "neutral",
+        "displayName": "Charcoal",
+        "canonical": "#2f2b2a",
+        "tonalRamp": [
+          "#0c0b0a",
+          "#151313",
+          "#1f1c1b",
+          "#282524",
+          "#595555",
+          "#8d8a8a",
+          "#c1bfbf",
+          "#eaeaea"
+        ]
+      },
+      "dark-2": {
+        "role": "neutral",
+        "displayName": "Deep Charcoal",
+        "canonical": "#242120",
+        "tonalRamp": [
+          "#090808",
+          "#100f0e",
+          "#171515",
+          "#1f1c1b",
+          "#504d4d",
+          "#878584",
+          "#bdbcbc",
+          "#e9e9e9"
+        ]
+      },
+      "on-dark": {
+        "role": "neutral",
+        "displayName": "Fog",
+        "canonical": "#d9d4d0",
+        "tonalRamp": [
+          "#363534",
+          "#625f5e",
+          "#8d8a87",
+          "#b8b4b1",
+          "#e1ddd9",
+          "#eae7e5",
+          "#f4f2f1",
+          "#fbfbfa"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero headline only, white on the photo overlay."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Centered section titles with the red underline; subpage h1."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card, step, FAQ, info and calculator headings (16-22px)."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text; 15px in cards, 15.5px base under 720px."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Buttons, nav, form labels, tabs, filter pills, inline links."
+      },
+      "label-caps": {
+        "displayName": "Label caps",
+        "purpose": "Uppercase price-table column headers only."
+      }
+    },
+    "shadows": [
+      {
+        "name": "rest",
+        "value": "0 2px 6px rgba(42,38,36,.05), 0 10px 30px rgba(42,38,36,.08)",
+        "purpose": "Fleet cards, panels, FAQ items, about photo."
+      },
+      {
+        "name": "raised",
+        "value": "0 4px 10px rgba(42,38,36,.07), 0 18px 44px rgba(42,38,36,.13)",
+        "purpose": "Why box and cards, hovered cards, floating buttons, viewer controls."
+      },
+      {
+        "name": "button",
+        "value": "0 6px 16px rgba(42,38,36,.18)",
+        "purpose": "Red primary button."
+      },
+      {
+        "name": "header-scrolled",
+        "value": "0 6px 24px rgba(42,38,36,.1)",
+        "purpose": "Sticky header after scroll."
+      },
+      {
+        "name": "focus-halo",
+        "value": "0 0 0 3px rgba(200,38,26,.15)",
+        "purpose": "Focused input/select, with red border."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.22,.61,.36,1)",
+        "purpose": "All lifts, reveals, underline and hero rise."
+      },
+      {
+        "name": "reveal",
+        "value": "opacity + translateY(22px), 0.7s, 70ms stagger capped at 5",
+        "purpose": "Scroll reveal of sections and card groups (IntersectionObserver)."
+      },
+      {
+        "name": "hero-rise",
+        "value": "rise 0.8s, delays 0 / .12s / .24s",
+        "purpose": "Hero headline, subline, actions on load."
+      },
+      {
+        "name": "hover",
+        "value": "0.2s color/background; 0.3s card lift -4px; 0.5s gallery zoom 1.06",
+        "purpose": "State transitions."
+      },
+      {
+        "name": "reduced",
+        "value": "prefers-reduced-motion or ?still (.no-motion)",
+        "purpose": "Disables reveals, hero rise, smooth scroll; transitions near zero."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide",
+        "value": "1180px"
+      },
+      {
+        "name": "tablet",
+        "value": "960px"
+      },
+      {
+        "name": "mobile",
+        "value": "720px"
+      },
+      {
+        "name": "narrow",
+        "value": "360px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Red pill for the main action (call, enquiry, send).",
+      "html": "<button class=\"ds-btn ds-btn-red\"><svg class=\"ds-ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 3.5h3.2l1.6 4.2-2 1.4a11.5 11.5 0 0 0 7.1 7.1l1.4-2 4.2 1.6V19a1.6 1.6 0 0 1-1.7 1.6A16.6 16.6 0 0 1 3.4 5.2 1.6 1.6 0 0 1 5 3.5z\"/></svg>Zavolajte nám</button>",
+      "css": ":host{--red:#c8261a;--red-dark:#a51d13;--red-tint:#fbeceb;--yellow:#ffb400;--ink:#2a2624;--text:#4a4542;--muted:#6b6562;--line:#e7e2de;--tint:#f6f4f2;--dark:#2f2b2a;--on-dark:#d9d4d0;--shadow:0 2px 6px rgba(42,38,36,.05),0 10px 30px rgba(42,38,36,.08);--shadow-hi:0 4px 10px rgba(42,38,36,.07),0 18px 44px rgba(42,38,36,.13);--ease:cubic-bezier(.22,.61,.36,1)} .ds-ico{width:1.1em;height:1.1em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round} .ds-btn{display:inline-flex;align-items:center;gap:.55em;padding:12px 24px;border-radius:999px;border:2px solid transparent;font:700 15px/1.2 Raleway,'Segoe UI',system-ui,sans-serif;font-variant-numeric:lining-nums;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s var(--ease)} .ds-btn:focus-visible{outline:3px solid var(--yellow);outline-offset:2px} .ds-btn-red{background:var(--red);color:#fff;box-shadow:0 6px 16px rgba(42,38,36,.18)} .ds-btn-red:hover{background:var(--red-dark);transform:translateY(-1px)}"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "White outline pill on the hero photo and the red CTA band.",
+      "html": "<div style=\"background:#2f2b2a;padding:24px\"><button class=\"ds-btn ds-btn-ghost\">Nezáväzná ponuka</button></div>",
+      "css": ":host{--red:#c8261a;--red-dark:#a51d13;--red-tint:#fbeceb;--yellow:#ffb400;--ink:#2a2624;--text:#4a4542;--muted:#6b6562;--line:#e7e2de;--tint:#f6f4f2;--dark:#2f2b2a;--on-dark:#d9d4d0;--shadow:0 2px 6px rgba(42,38,36,.05),0 10px 30px rgba(42,38,36,.08);--shadow-hi:0 4px 10px rgba(42,38,36,.07),0 18px 44px rgba(42,38,36,.13);--ease:cubic-bezier(.22,.61,.36,1)} .ds-btn{display:inline-flex;align-items:center;gap:.55em;padding:12px 24px;border-radius:999px;border:2px solid transparent;font:700 15px/1.2 Raleway,'Segoe UI',system-ui,sans-serif;font-variant-numeric:lining-nums;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s var(--ease)} .ds-btn:focus-visible{outline:3px solid var(--yellow);outline-offset:2px} .ds-btn-ghost{background:transparent;border-color:rgba(255,255,255,.85);color:#fff} .ds-btn-ghost:hover{background:#fff;color:var(--ink)}"
+    },
+    {
+      "name": "White Button",
+      "kind": "button",
+      "refersTo": "button-white",
+      "description": "White pill with red text on red surfaces.",
+      "html": "<div style=\"background:#c8261a;padding:24px\"><button class=\"ds-btn ds-btn-white\">Kontaktujte nás</button></div>",
+      "css": ":host{--red:#c8261a;--red-dark:#a51d13;--red-tint:#fbeceb;--yellow:#ffb400;--ink:#2a2624;--text:#4a4542;--muted:#6b6562;--line:#e7e2de;--tint:#f6f4f2;--dark:#2f2b2a;--on-dark:#d9d4d0;--shadow:0 2px 6px rgba(42,38,36,.05),0 10px 30px rgba(42,38,36,.08);--shadow-hi:0 4px 10px rgba(42,38,36,.07),0 18px 44px rgba(42,38,36,.13);--ease:cubic-bezier(.22,.61,.36,1)} .ds-btn{display:inline-flex;align-items:center;gap:.55em;padding:12px 24px;border-radius:999px;border:2px solid transparent;font:700 15px/1.2 Raleway,'Segoe UI',system-ui,sans-serif;font-variant-numeric:lining-nums;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s var(--ease)} .ds-btn:focus-visible{outline:3px solid var(--yellow);outline-offset:2px} .ds-btn-white{background:#fff;color:var(--red)} .ds-btn-white:hover{background:var(--ink);color:#fff}"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Labelled field with red focus halo.",
+      "html": "<label class=\"ds-field\"><span>Telefón</span><input type=\"tel\" placeholder=\"0907 777 775\"></label>",
+      "css": ":host{--red:#c8261a;--red-dark:#a51d13;--red-tint:#fbeceb;--yellow:#ffb400;--ink:#2a2624;--text:#4a4542;--muted:#6b6562;--line:#e7e2de;--tint:#f6f4f2;--dark:#2f2b2a;--on-dark:#d9d4d0;--shadow:0 2px 6px rgba(42,38,36,.05),0 10px 30px rgba(42,38,36,.08);--shadow-hi:0 4px 10px rgba(42,38,36,.07),0 18px 44px rgba(42,38,36,.13);--ease:cubic-bezier(.22,.61,.36,1)} .ds-field{display:grid;gap:6px;max-width:320px} .ds-field span{font:700 14.5px/1.3 Raleway,sans-serif;color:var(--ink)} .ds-field input{padding:12px 14px;border:1px solid #d6d0cb;border-radius:8px;background:#fff;color:var(--ink);font:400 16px 'Open Sans',sans-serif;transition:border-color .2s,box-shadow .2s} .ds-field input:focus{outline:none;border-color:var(--red);box-shadow:0 0 0 3px rgba(200,38,26,.15)}"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "header",
+      "description": "White header links; hover and active turn red, active draws a 2px red underline.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\" aria-current=\"true\">Služby</a><a href=\"#\">Technika</a><a href=\"#\">Cenník</a><a href=\"#\">Kontakt</a></nav>",
+      "css": ":host{--red:#c8261a;--red-dark:#a51d13;--red-tint:#fbeceb;--yellow:#ffb400;--ink:#2a2624;--text:#4a4542;--muted:#6b6562;--line:#e7e2de;--tint:#f6f4f2;--dark:#2f2b2a;--on-dark:#d9d4d0;--shadow:0 2px 6px rgba(42,38,36,.05),0 10px 30px rgba(42,38,36,.08);--shadow-hi:0 4px 10px rgba(42,38,36,.07),0 18px 44px rgba(42,38,36,.13);--ease:cubic-bezier(.22,.61,.36,1)} .ds-nav{display:flex;gap:4px;background:#fff;padding:12px} .ds-nav a{position:relative;padding:10px 12px;color:var(--ink);text-decoration:none;font:700 15px/1 Raleway,sans-serif;transition:color .2s} .ds-nav a::after{content:'';position:absolute;left:12px;right:12px;bottom:2px;height:2px;background:var(--red);transform:scaleX(0);transition:transform .25s var(--ease)} .ds-nav a:hover,.ds-nav a[aria-current=true]{color:var(--red)} .ds-nav a[aria-current=true]::after{transform:scaleX(1)}"
+    },
+    {
+      "name": "Filter Pills",
+      "kind": "chip",
+      "refersTo": "filter-pill",
+      "description": "Fleet and gallery filters; pressed state fills red.",
+      "html": "<div class=\"ds-filters\"><button aria-pressed=\"true\">Všetko</button><button aria-pressed=\"false\">Bagre</button><button aria-pressed=\"false\">Nákladné autá</button></div>",
+      "css": ":host{--red:#c8261a;--red-dark:#a51d13;--red-tint:#fbeceb;--yellow:#ffb400;--ink:#2a2624;--text:#4a4542;--muted:#6b6562;--line:#e7e2de;--tint:#f6f4f2;--dark:#2f2b2a;--on-dark:#d9d4d0;--shadow:0 2px 6px rgba(42,38,36,.05),0 10px 30px rgba(42,38,36,.08);--shadow-hi:0 4px 10px rgba(42,38,36,.07),0 18px 44px rgba(42,38,36,.13);--ease:cubic-bezier(.22,.61,.36,1)} .ds-filters{display:flex;gap:10px;flex-wrap:wrap} .ds-filters button{border:1px solid var(--line);background:#fff;color:var(--ink);padding:10px 20px;border-radius:999px;font:700 14.5px/1 Raleway,sans-serif;cursor:pointer;transition:background .2s,color .2s,border-color .2s} .ds-filters button:hover{border-color:var(--red);color:var(--red)} .ds-filters button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}"
+    },
+    {
+      "name": "Service Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Bordered white card with a round tinted icon badge that flips red on hover.",
+      "html": "<article class=\"ds-svc\"><span class=\"ds-badge\"><svg class=\"ds-ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M2.5 16.5V7h11v9.5M13.5 10h4l3 3.5v3h-7\"/><circle cx=\"6.5\" cy=\"17.5\" r=\"1.8\"/><circle cx=\"17\" cy=\"17.5\" r=\"1.8\"/></svg></span><h3>Doprava materiálu</h3><p>Piesok, štrk a kamenivo nákladnými autami do 22 t.</p><a href=\"#\">Viac <svg class=\"ds-ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 12h15M13 6l6 6-6 6\"/></svg></a></article>",
+      "css": ":host{--red:#c8261a;--red-dark:#a51d13;--red-tint:#fbeceb;--yellow:#ffb400;--ink:#2a2624;--text:#4a4542;--muted:#6b6562;--line:#e7e2de;--tint:#f6f4f2;--dark:#2f2b2a;--on-dark:#d9d4d0;--shadow:0 2px 6px rgba(42,38,36,.05),0 10px 30px rgba(42,38,36,.08);--shadow-hi:0 4px 10px rgba(42,38,36,.07),0 18px 44px rgba(42,38,36,.13);--ease:cubic-bezier(.22,.61,.36,1)} .ds-ico{width:1.1em;height:1.1em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round} .ds-svc{max-width:280px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:34px 26px 28px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px;font:400 15px/1.6 'Open Sans',sans-serif;transition:transform .3s var(--ease),box-shadow .3s,border-color .3s} .ds-svc:hover{transform:translateY(-4px);box-shadow:var(--shadow-hi);border-color:transparent} .ds-badge{display:inline-grid;place-items:center;width:60px;height:60px;border-radius:50%;background:var(--red-tint);color:var(--red);transition:background .3s,color .3s} .ds-badge .ds-ico{width:28px;height:28px;stroke-width:1.6} .ds-svc:hover .ds-badge{background:var(--red);color:#fff} .ds-svc h3{margin:0;font:800 16.5px/1.35 Raleway,sans-serif;text-transform:uppercase;letter-spacing:.03em;color:var(--ink)} .ds-svc p{margin:0;color:var(--muted)} .ds-svc a{display:inline-flex;align-items:center;gap:4px;color:var(--red);text-decoration:none;font:700 14.5px/1 Raleway,sans-serif}"
+    },
+    {
+      "name": "Why-us Box",
+      "kind": "custom",
+      "refersTo": "why-box",
+      "description": "Red rounded box that overlaps the hero beside the white icon cards.",
+      "html": "<div class=\"ds-why\"><h2>Prečo si vybrať nás?</h2><p>Jeden kontakt, vlastné stroje a ľudia od výkopu po odvoz.</p><button class=\"ds-why-btn\">Kontaktujte nás</button></div>",
+      "css": ":host{--red:#c8261a;--red-dark:#a51d13;--red-tint:#fbeceb;--yellow:#ffb400;--ink:#2a2624;--text:#4a4542;--muted:#6b6562;--line:#e7e2de;--tint:#f6f4f2;--dark:#2f2b2a;--on-dark:#d9d4d0;--shadow:0 2px 6px rgba(42,38,36,.05),0 10px 30px rgba(42,38,36,.08);--shadow-hi:0 4px 10px rgba(42,38,36,.07),0 18px 44px rgba(42,38,36,.13);--ease:cubic-bezier(.22,.61,.36,1)} .ds-why{max-width:340px;background:var(--red);color:#fff;padding:34px 32px;border-radius:12px;box-shadow:var(--shadow-hi);display:flex;flex-direction:column;gap:16px;align-items:flex-start;font:400 15px/1.65 'Open Sans',sans-serif} .ds-why h2{margin:0;font:800 25px/1.2 Raleway,sans-serif} .ds-why p{margin:0} .ds-why-btn{padding:10px 22px;border:0;border-radius:999px;background:#fff;color:var(--red);font:700 14.5px/1.2 Raleway,sans-serif;cursor:pointer;transition:background .2s,color .2s} .ds-why-btn:hover{background:var(--ink);color:#fff} .ds-why-btn:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}"
+    },
+    {
+      "name": "Section Title",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Centered Raleway 800 title with a 56x3px red underline and muted subtitle.",
+      "html": "<div class=\"ds-head\"><h2>Naša technika</h2><p>Vlastné stroje pre zemné práce, dopravu aj búranie.</p></div>",
+      "css": ":host{--red:#c8261a;--red-dark:#a51d13;--red-tint:#fbeceb;--yellow:#ffb400;--ink:#2a2624;--text:#4a4542;--muted:#6b6562;--line:#e7e2de;--tint:#f6f4f2;--dark:#2f2b2a;--on-dark:#d9d4d0;--shadow:0 2px 6px rgba(42,38,36,.05),0 10px 30px rgba(42,38,36,.08);--shadow-hi:0 4px 10px rgba(42,38,36,.07),0 18px 44px rgba(42,38,36,.13);--ease:cubic-bezier(.22,.61,.36,1)} .ds-head{text-align:center;max-width:640px;margin:0 auto} .ds-head h2{position:relative;margin:0;padding-bottom:18px;font:800 38px/1.2 Raleway,sans-serif;color:var(--ink)} .ds-head h2::after{content:'';position:absolute;bottom:0;left:50%;width:56px;height:3px;border-radius:2px;background:var(--red);transform:translateX(-50%)} .ds-head p{margin:18px 0 0;font:400 17px/1.7 'Open Sans',sans-serif;color:var(--muted)}"
+    },
+    {
+      "name": "FAQ Item",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Rounded accordion item; the tinted plus badge rotates and fills red when open.",
+      "html": "<details class=\"ds-faq\" open><summary>Robíte aj cez víkend?<span class=\"ds-faq-i\"><svg class=\"ds-ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 6v12M6 12h12\"/></svg></span></summary><p>Po dohode áno, termín prispôsobíme stavbe.</p></details>",
+      "css": ":host{--red:#c8261a;--red-dark:#a51d13;--red-tint:#fbeceb;--yellow:#ffb400;--ink:#2a2624;--text:#4a4542;--muted:#6b6562;--line:#e7e2de;--tint:#f6f4f2;--dark:#2f2b2a;--on-dark:#d9d4d0;--shadow:0 2px 6px rgba(42,38,36,.05),0 10px 30px rgba(42,38,36,.08);--shadow-hi:0 4px 10px rgba(42,38,36,.07),0 18px 44px rgba(42,38,36,.13);--ease:cubic-bezier(.22,.61,.36,1)} .ds-ico{width:1.1em;height:1.1em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round} .ds-faq{max-width:560px;background:#fff;border-radius:12px;box-shadow:var(--shadow);overflow:hidden;font:400 16px/1.7 'Open Sans',sans-serif;color:var(--text)} .ds-faq summary{list-style:none;cursor:pointer;position:relative;padding:20px 60px 20px 24px;font:700 17px/1.4 Raleway,sans-serif;color:var(--ink)} .ds-faq summary::-webkit-details-marker{display:none} .ds-faq[open] summary{color:var(--red)} .ds-faq-i{position:absolute;right:20px;top:50%;margin-top:-15px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--red-tint);color:var(--red);transition:transform .3s,background .3s,color .3s} .ds-faq-i .ds-ico{width:18px;height:18px;stroke-width:2.2} .ds-faq[open] .ds-faq-i{transform:rotate(45deg);background:var(--red);color:#fff} .ds-faq p{margin:0;padding:0 24px 22px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Reliable Local Contractor",
+    "overview": "A conventional, bright company site built for trust through clarity. White and very light warm-grey sections alternate under a charcoal contact strip; a single brand red, taken from the logo's field, carries every action, active state, accent rule and icon. Real job and machine photographs do the persuading; the interface stays quiet, rounded and soft-shadowed around them.\n\nThe world follows the user's binding reference (a clean, bright regional contractor site): a full-bleed photo hero with a dark left-weighted overlay, a red box and white icon cards overlapping its bottom edge, centered section titles with a short red underline, and icon card grids. Density is moderate, rhythm is generous and even. An earlier conceptual direction (\"aggregate yard\", stencil type, dark earth palette) was tried and rejected; nothing from it carries over.",
+    "keyCharacteristics": [
+      "White and warm-grey (`tint`) sections, charcoal only at the top strip and footer.",
+      "One accent: brand red. Logo yellow appears only as a tiny detail.",
+      "Raleway extra-bold headings over Open Sans body, lining numerals everywhere numbers matter.",
+      "Gently rounded cards (12px), pill buttons, round tinted icon badges.",
+      "Soft, warm, neutral shadows; nothing hard-edged.",
+      "Authored inline line icons (24px grid, 1.8 stroke, round caps and joins)."
+    ],
+    "rules": [
+      {
+        "name": "The One Red Rule",
+        "body": "Red is the only accent and the only action color. Every clickable primary thing, every selected state and every accent rule is red; nothing else competes.",
+        "section": "colors"
+      },
+      {
+        "name": "The Yellow Pinch Rule",
+        "body": "Yellow belongs to the logo. Outside the logo it appears only as small icons on charcoal and as the focus outline on red or charcoal surfaces.",
+        "section": "colors"
+      },
+      {
+        "name": "The Lining Numerals Rule",
+        "body": "Raleway defaults to old-style figures; every heading, button, price, counter and step number forces `lining-nums`, and price/calculator figures add `tabular-nums`. Numbers are the product here (prices, tonnage, phone).",
+        "section": "typography"
+      },
+      {
+        "name": "The Soft Lift Rule",
+        "body": "Depth is soft and warm: blurred ink-tinted shadows and small vertical lifts. No hard offset shadows, no black shadows.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep red (`#d02828`) as the single accent and action color; hover to `red-dark`.",
+      "**Do** alternate white and `tint` sections, with charcoal reserved for the top strip and footer.",
+      "**Do** set headings in Raleway 800 with lining numerals, body in Open Sans 400 at 16px/1.7.",
+      "**Do** put icons in round `red-tint` badges using the 1.8-stroke line sprite; flip the badge to solid red on card hover.",
+      "**Do** use 12px cards, 8px inputs and pill buttons; lift cards with the soft warm shadows and a 4px rise.",
+      "**Do** show machines `contain`ed on white and jobs as real cropped photos.",
+      "**Do** honor `prefers-reduced-motion` and `?still` for every new motion."
+    ],
+    "donts": [
+      "**Don't** introduce a second accent color or use yellow as a fill or text color.",
+      "**Don't** bring back the rejected aggregate-yard world: stencil display type, dark earth palette, bin/plate metaphors.",
+      "**Don't** use hard offset shadows, black shadows or square corners on cards and buttons.",
+      "**Don't** add small uppercase labels above section titles; the centered title with its red underline is the only heading ornament.",
+      "**Don't** use icon fonts, emoji or filled glyph icons; extend the inline line sprite instead."
+    ]
+  }
+}

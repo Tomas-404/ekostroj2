@@ -51,6 +51,7 @@ One contact does the whole chain with its own machines and people: dig, haul awa
 ## Evidence on Hand
 
 - Real job photos: `c:\Ekostroj web\img\foto\` (optimized), originals in `img\orig\gal\` by category (zemne, dovoz_preprava, betonovanie, buracie_likvidacia, kontajnery, studne, zaklady, zamkova, zumpy, zim_udrzba, kladivo).
+- Hero photo (since 2026-12-15, client's choice): row of red and coloured roll-off containers, supplied by the client, served as `img/foto/hero-kontajnery-1200.jpg` / `hero-kontajnery-1849.jpg`. og:image and JSON-LD image still use the company's own `img/foto/hero.jpg`.
 - Machine photos: `img\stroje\` (small) and `img\orig\card_*.jpg`.
 - Contacts: +421 907 777 775 (Martin Kumpan), info@ekostroj.sk, Kuchyňa 231, 900 52 Kuchyňa. IČO 47 670 479, IČ DPH SK2024035640. Founded 2000.
 - **No testimonials exist.** The incumbent ones are placeholders; do not show testimonials, client logos, project counts, or ratings that were not supplied.
